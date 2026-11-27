@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Duolingo Clone: learn a language, one tiny win at a time">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131f24"/>
+      <stop offset="1" stop-color="#1f3239"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58CC02"/>
+      <stop offset="0.55" stop-color="#9BE83A"/>
+      <stop offset="1" stop-color="#FFD900"/>
+    </linearGradient>
+    <style>
+      .f { font-family: 'Nunito', 'Segoe UI', Arial, sans-serif; }
+      @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+      @keyframes pulse { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+      .n1 { animation: bob 3.2s ease-in-out infinite; }
+      .n2 { animation: bob 3.2s ease-in-out .5s infinite; }
+      .n3 { animation: bob 3.2s ease-in-out 1s infinite; }
+      .n4 { animation: bob 3.2s ease-in-out 1.5s infinite; }
+      .dot { animation: pulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="357" rx="27" fill="none" stroke="#2a4255" stroke-width="3"/>
+
+  <!-- winding learning path -->
+  <path d="M700 300 C 780 300, 780 230, 860 230 S 940 130, 1020 130 S 1100 70, 1150 70"
+        fill="none" stroke="#2a4255" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 22"/>
+
+  <!-- skill nodes -->
+  <g class="n1"><ellipse cx="700" cy="312" rx="38" ry="12" fill="#46A302"/><circle cx="700" cy="296" r="38" fill="#58CC02"/>
+    <path d="M684 297 l11 11 l21 -23" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="n2"><ellipse cx="860" cy="246" rx="38" ry="12" fill="#46A302"/><circle cx="860" cy="230" r="38" fill="#58CC02"/>
+    <path d="M844 231 l11 11 l21 -23" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g class="n3"><ellipse cx="1020" cy="146" rx="38" ry="12" fill="#E0B800"/><circle cx="1020" cy="130" r="38" fill="#FFD900"/>
+    <path d="M1020 108 l7 15 l16 2 l-12 11 l3 16 l-14 -8 l-14 8 l3 -16 l-12 -11 l16 -2z" fill="#fff"/></g>
+  <g class="n4"><ellipse cx="1148" cy="86" rx="30" ry="10" fill="#2a4255"/><circle cx="1148" cy="72" r="30" fill="#3a5568"/>
+    <rect x="1138" y="68" width="20" height="16" rx="3" fill="#6b8fa3"/><path d="M1142 68 v-6 a8 8 0 0 1 16 0 v6" fill="none" stroke="#6b8fa3" stroke-width="4"/></g>
+
+  <!-- title -->
+  <text x="60" y="140" class="f" font-size="26" font-weight="800" fill="#1CB0F6" letter-spacing="6">FULL-STACK LANGUAGE LEARNING</text>
+  <text x="56" y="228" class="f" font-size="88" font-weight="900" fill="url(#title)">Duolingo Clone</text>
+  <text x="60" y="280" class="f" font-size="26" font-weight="700" fill="#6b8fa3">Streaks. Hearts. XP. Crowns. Learn Spanish, one tiny win at a time.</text>
+
+  <!-- status dots -->
+  <g class="f" font-size="20" font-weight="800">
+    <circle class="dot" cx="68" cy="325" r="7" fill="#FF4B4B"/>
+    <circle class="dot" cx="92" cy="325" r="7" fill="#FF4B4B" style="animation-delay:.3s"/>
+    <circle class="dot" cx="116" cy="325" r="7" fill="#FF4B4B" style="animation-delay:.6s"/>
+    <text x="136" y="332" fill="#6b8fa3">hearts: 3 / 3</text>
+  </g>
+</svg>
